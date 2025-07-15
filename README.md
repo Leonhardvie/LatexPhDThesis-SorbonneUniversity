@@ -10,6 +10,7 @@ CUED PhD thesis template for Sorbonne University
 
 ## Author(s)
 *   Krishna Kumar
+*   https://github.com/kks32/phd-thesis-template/tree/v2.4
 
 ## Revised by
 *   Eineschraube Yu, July 2025
