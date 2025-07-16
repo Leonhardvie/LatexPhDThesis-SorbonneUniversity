@@ -975,16 +975,16 @@ wish to left align your text}
   \hfill
 	% \vspace{.15\PHD@titlepagespacing}
 	{\usebox{\PHD@collegecrest}}
-	\vspace{.1\PHD@titlepagespacing}
+	% \vspace{.1\PHD@titlepagespacing}
 \else
 	% \vspace{.25\PHD@titlepagespacing}
   \hfill
 	{\usebox{\PHD@crest}}
-	\vspace{.15\PHD@titlepagespacing}
+	% \vspace{.15\PHD@titlepagespacing}
 \fi
 
 % Submission
-\vspace{.15\PHD@titlepagespacing}
+% \vspace{.15\PHD@titlepagespacing}
 {\usebox{\PHD@submission}}
 \vspace{.15\PHD@titlepagespacing}
 
@@ -1201,6 +1201,7 @@ wish to left align your text}
       \\
       \centering \Large {\@englishtitle}
     } % subtitle is defined
+      \vspace{0.8cm}
   \end{minipage}
 \end{lrbox}
 
@@ -1223,9 +1224,13 @@ wish to left align your text}
 \newsavebox{\PHD@author}
 \begin{lrbox}{\PHD@author}
   \begin{minipage}[c]{\textwidth}
-    \centering \normalsize \authortext \par
-    \centering \Large \bfseries{\@author}
-      \vspace{0.5em}   
+      \vspace{0.8cm}   
+    \centering \small \authortext \par
+      \vspace{0.2cm}
+    \centering \Large 
+    % \bfseries
+    {\@author}
+      \vspace{0.6cm}   
   \end{minipage}
 \end{lrbox}
 
@@ -1252,8 +1257,9 @@ wish to left align your text}
 \begin{lrbox}{\PHD@supervisor}
   \begin{minipage}[c]{\textwidth}
     \begin{center}
-      \normalsize \supervisortext \par
+      \small \supervisortext \par
         \large {\@supervisor} \par
+      \vspace{0.6cm}
     \end{center}
   \end{minipage}
 \end{lrbox}
@@ -1289,7 +1295,8 @@ wish to left align your text}
 \newsavebox{\PHD@soutenancedate}
 \begin{lrbox}{\PHD@soutenancedate}
   \begin{minipage}[c]{\textwidth}
-    \centering {\normalsize \@soutenancedate \par}
+    \centering {\small \@soutenancedate \par}
+      \vspace{0.6cm}
   \end{minipage}
 \end{lrbox}
 
@@ -1298,20 +1305,22 @@ wish to left align your text}
 \begin{lrbox}{\PHD@submission}
   \begin{minipage}[c]{\textwidth}
     \begin{center}
+      \vspace{0.4cm}
       \Large \textbf \submissiontext \par
       \Large \textbf {\@universityname} \par
       \vspace{0.6cm}
-      \normalsize \degreetext \par
+      \small \degreetext \par
       \vspace{0.2cm}
       \large {\@degreetype} \par
       \vspace{0.6cm}
-      \normalsize \specialitetext {\@specialite} \par
+      \small \specialitetext {\@specialite} \par
       \vspace{0.2cm}
-      \normalsize \ecoledoctoraletext {\@edoctorale} \par
+      \small \ecoledoctoraletext {\@edoctorale} \par
       \vspace{0.6cm}
-      \normalsize \labtext \par
+      \small \labtext \par
       \vspace{0.2cm}
       \large {\@labname} \par
+      \vspace{0.6cm}
     \end{center}
   \end{minipage}
 \end{lrbox}
@@ -1320,8 +1329,9 @@ wish to left align your text}
 \newsavebox{\PHD@jurybox}
   \begin{lrbox}{\PHD@jurybox}
     \begin{minipage}[c]{\textwidth}
+      \vspace{0.8cm}
       \centering
-      \normalsize {\jurytext} \par \vspace{0.2cm}
+      \small {\jurytext} \par \vspace{0.2cm}
       \hspace*{-3cm}
       \resizebox{1.3\textwidth}{!}{
       \begin{tabular}{lll}
