@@ -970,17 +970,9 @@ wish to left align your text}
 % Crest
 
 \ifPHD@lablogo%
-  \hspace{-0.15\textwidth}
-  {\usebox{\PHD@crest}}
-  \hfill
-	% \vspace{.15\PHD@titlepagespacing}
-	{\usebox{\PHD@collegecrest}}
-	% \vspace{.1\PHD@titlepagespacing}
+  \makebox[\textwidth][c]{{\usebox{\PHD@crest}}\hspace{0.5em}{\usebox{\PHD@collegecrest}}}
 \else
-	% \vspace{.25\PHD@titlepagespacing}
-  \hfill
-	{\usebox{\PHD@crest}}
-	% \vspace{.15\PHD@titlepagespacing}
+  \makebox[\textwidth][c]{\usebox{\PHD@crest}}
 \fi
 
 % Submission
@@ -1332,13 +1324,12 @@ wish to left align your text}
       \vspace{0.8cm}
       \centering
       \small {\jurytext} \par \vspace{0.2cm}
-      \hspace*{-3cm}
-      \resizebox{1.3\textwidth}{!}{
+      \makebox[\textwidth][c]{\resizebox{1.3\textwidth}{!}{%
       \begin{tabular}{lll}
         % {\textwidth}{X X X}
         \@jurors
-      \end{tabular}
-      }
+      \end{tabular}%
+      }}
     \end{minipage}
   \end{lrbox}
 

@@ -111,7 +111,13 @@
 
 \frontmatter
 
+% Reduce the top/bottom margins on the cover page only, so the cover content
+% spreads out over a taller area (less blank at the top and bottom, less cramped).
+% Adjust the two values below to taste; they only affect this title page.
+\newgeometry{left=37mm,right=25mm,top=8mm,bottom=10mm}
 \maketitle
+\clearpage
+\restoregeometry
 
 \include{Dedication/dedication}
 \include{Declaration/declaration}
